@@ -2,7 +2,7 @@
 
 Estudiante de Ingeniería en Informática en **Duoc UC**, enfocado en análisis de datos, inteligencia de negocios y ciberseguridad. Construyo herramientas en Python + SQL para **auditoría de sistemas y procesos**, y busco una práctica donde aplicar análisis de datos y criterio técnico a controles de acceso, gestión de cambios y seguridad de la información. Con base en Santiago, Chile.
 
-**Email:** claudiokevin.galiano@gmail.com · **LinkedIn:** _agrega tu URL_ · **Fotografía:** [@kenji.inraw](https://instagram.com/kenji.inraw)
+**Email:** claudiokevin.galiano@gmail.com · **LinkedIn:** [claudio-galiano-gonzalez](https://www.linkedin.com/in/claudio-galiano-gonzalez-a52b7b44b) · **Fotografía:** [@kenji.inraw](https://instagram.com/kenji.inraw)
 
 ## En qué trabajo
 
