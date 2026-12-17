@@ -34,4 +34,4 @@ Estudiante de Ingeniería en Informática en **Duoc UC**, enfocado en análisis 
   <a href="https://www.instagram.com/kenji.inraw"><img src="https://img.shields.io/badge/Instagram%20%40kenji.inraw-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
-<sub>📷 También fotógrafo · Disponibilidad inmediata para práctica</sub>
+<sub>📷 También fotógrafo </sub>
